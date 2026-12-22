@@ -1,0 +1,10 @@
+{
+  "engine": "adaptive_optics",
+  "inputs": {
+    "aberration_rms_rad": 1.0,
+    "budget": 96,
+    "order": 2,
+    "photons": null,
+    "seed": 3
+  }
+}

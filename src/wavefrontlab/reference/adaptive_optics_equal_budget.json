@@ -1,0 +1,2 @@
+{"engine": "adaptive_optics", "description": "Synthetic 1.0 rad RMS aberration, 2-photon metric, 96 evaluations per algorithm",
+ "inputs": {"aberration_rms_rad": 1.0, "budget": 96, "order": 2, "seed": 3}}

@@ -1,0 +1,9 @@
+{
+  "engine": "slm_calibration",
+  "inputs": {
+    "bits": 8,
+    "gamma": 1.25,
+    "noise": 0.01,
+    "seed": 0
+  }
+}

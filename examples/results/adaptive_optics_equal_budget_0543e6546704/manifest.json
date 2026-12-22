@@ -1,0 +1,17 @@
+{
+  "core_version": "0.9.0",
+  "engine": "adaptive_optics",
+  "engine_source_sha256": "2b7a271f089289fdf263249f917c2ac6ce21296a0e29332dc7127880ff7f6cf8",
+  "files": {
+    "inputs.json": "63a7883e839184f73dd9d5bd1055c4fad6b8f66b41fd8bbd01ee177c968c88f0",
+    "outputs.json": "ac45192319956ae9c82d50702b463b615ef5d58fb2882745615da38abacf82ed"
+  },
+  "inputs_digest": "e57286c89491dc5943133d3efb2dc2e0f7ec6b5df4632afeff24291bdc7f8cca",
+  "origin": "public-core",
+  "outputs_digest": "b03c96a4f790bc62e5c4b1a22ec391b0dd245a42f1eb63c16cbae71fa0cbf611",
+  "package": "wavefrontlab",
+  "package_version": "0.9.0",
+  "platform": "Windows",
+  "python": "3.12.4",
+  "schema": "opticalagent.run/1"
+}

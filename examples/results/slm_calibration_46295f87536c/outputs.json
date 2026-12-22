@@ -1,0 +1,25 @@
+{
+  "calibrated": {
+    "max_abs_error_rad": 0.028573714184989996,
+    "quantisation_limit_rad": 0.008147926831520899,
+    "rms_error_rad": 0.010925143184080267,
+    "rms_error_waves": 0.001738790541733103
+  },
+  "device": {
+    "bits": 8,
+    "gamma": 1.25,
+    "ripple_period": 37.0,
+    "ripple_rad": 0.05,
+    "stroke_rad": 7.225663103256523
+  },
+  "noise": 0.01,
+  "reachable_2pi": true,
+  "seed": 0,
+  "stroke_measured_rad": 7.1877977713514545,
+  "uncalibrated_linear": {
+    "max_abs_error_rad": 0.6525314177160659,
+    "quantisation_limit_rad": 0.008147926831520899,
+    "rms_error_rad": 0.46821867869329487,
+    "rms_error_waves": 0.07451931716199378
+  }
+}

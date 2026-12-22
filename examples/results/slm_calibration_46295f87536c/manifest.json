@@ -1,0 +1,17 @@
+{
+  "core_version": "0.9.0",
+  "engine": "slm_calibration",
+  "engine_source_sha256": "2b7a271f089289fdf263249f917c2ac6ce21296a0e29332dc7127880ff7f6cf8",
+  "files": {
+    "inputs.json": "fa742b8cfb86248e23a47f11512a76e8b284483891d48f18c234be0e2cecea6c",
+    "outputs.json": "7554304f19c2148f1a50f994e45ce0cb2d28108e143799ed940cc26026db23cf"
+  },
+  "inputs_digest": "acfc0f95e6cdd406d56ed1be50e8324e5de023716a87fd2a2fbf51ce51ce4bf9",
+  "origin": "public-core",
+  "outputs_digest": "7f95a536ffacf79e673d828a287c087cf4bc5fa4d44e0cd958fa9d06d8bfd68d",
+  "package": "wavefrontlab",
+  "package_version": "0.9.0",
+  "platform": "Windows",
+  "python": "3.12.4",
+  "schema": "opticalagent.run/1"
+}

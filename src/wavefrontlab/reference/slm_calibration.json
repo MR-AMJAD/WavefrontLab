@@ -1,0 +1,2 @@
+{"engine": "slm_calibration", "description": "Generic synthetic 8-bit phase SLM with gamma 1.25 response",
+ "inputs": {"bits": 8, "gamma": 1.25, "noise": 0.01, "seed": 0}}
