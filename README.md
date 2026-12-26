@@ -15,7 +15,13 @@ Public Preview 0.9.0 · MIT licence · Python 3.10 or newer · simulation only, 
 
 ## Quick start
 
-Not on PyPI yet, so install from source. Put this repository and [OpticalAgent](https://github.com/MR-AMJAD/OpticalAgent), which contains the
+Install the release from PyPI in a virtual environment.
+
+```bash
+python -m pip install wavefrontlab
+```
+
+To install from source instead, put this repository and [OpticalAgent](https://github.com/MR-AMJAD/OpticalAgent), which contains the
 shared package `opticalagent-core`, side by side in one folder and run there:
 
 ```
